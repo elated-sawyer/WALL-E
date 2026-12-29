@@ -4,8 +4,11 @@
 
 # WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents
 
-[**arXiv**](https://arxiv.org/abs/2504.15785) • 
-[**huggingface**](https://huggingface.co/papers/2504.15785) • [**code**](https://github.com/elated-sawyer/WALL-E)
+[**NeurIPS 2025**](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5e772a13ccba5255331240dcd99aa38b-Abstract-Conference.html) •
+[**arXiv (WALL-E 2.0)**](https://arxiv.org/abs/2504.15785) •
+[**arXiv (Rule Learning)**](https://arxiv.org/abs/2410.07484) •
+[**Hugging Face**](https://huggingface.co/papers/2504.15785) •
+[**Code**](https://github.com/elated-sawyer/WALL-E)
 
 </div>
 
@@ -192,13 +195,54 @@ The backbone API model (GPT-4-32k) employed in the Mars experiments is no longer
 
 ## Citation
 
-If you find our work useful, please cite:
+If you use WALL-E in your research, please cite the **[NeurIPS 2025 paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5e772a13ccba5255331240dcd99aa38b-Abstract-Conference.html)**, the final version of this work.
+
+```bibtex
+@inproceedings{NEURIPS2025_5e772a13,
+  title     = {{WALL-E}: World Alignment by {NeuroSymbolic} Learning improves World Model-based {LLM} Agents},
+  author    = {Zhou, Siyu and Zhou, Tianyi and Yang, Yijun and Long, Guodong and Ye, Deheng and Jiang, Jing and Zhang, Chengqi},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {38, Main Conference},
+  pages     = {65352--65391},
+  year      = {2025},
+  doi       = {10.52202/085713-2192}
+}
+```
+
+### Earlier versions
+
+If you discuss a method or result specific to an earlier version, cite the corresponding preprint.
+
+<details>
+<summary>WALL-E 2.0 · NeuroSymbolic Learning (2025)</summary>
+
+[arXiv:2504.15785](https://arxiv.org/abs/2504.15785)
 
 ```bibtex
 @article{zhou2025wall,
-  title={WALL-E 2.0: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents},
-  author={Zhou, Siyu and Zhou, Tianyi and Yang, Yijun and Long, Guodong and Ye, Deheng and Jiang, Jing and Zhang, Chengqi},
-  journal={arXiv preprint arXiv:2504.15785},
-  year={2025}
+  title   = {{WALL-E} 2.0: World Alignment by {NeuroSymbolic} Learning improves World Model-based {LLM} Agents},
+  author  = {Zhou, Siyu and Zhou, Tianyi and Yang, Yijun and Long, Guodong and Ye, Deheng and Jiang, Jing and Zhang, Chengqi},
+  journal = {arXiv preprint arXiv:2504.15785},
+  year    = {2025},
+  url     = {https://arxiv.org/abs/2504.15785}
 }
 ```
+
+</details>
+
+<details>
+<summary>Original WALL-E · Rule Learning (2024)</summary>
+
+[arXiv:2410.07484](https://arxiv.org/abs/2410.07484)
+
+```bibtex
+@article{zhou2024wall,
+  title   = {{WALL-E}: World Alignment by Rule Learning Improves World Model-based {LLM} Agents},
+  author  = {Zhou, Siyu and Zhou, Tianyi and Yang, Yijun and Long, Guodong and Ye, Deheng and Jiang, Jing and Zhang, Chengqi},
+  journal = {arXiv preprint arXiv:2410.07484},
+  year    = {2024},
+  url     = {https://arxiv.org/abs/2410.07484}
+}
+```
+
+</details>
